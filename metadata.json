@@ -1,0 +1,8 @@
+{
+  "name": "Remix: MediTrack",
+  "description": "A comprehensive personal health companion for tracking vitals, symptoms, medicine reminders, storing prescriptions, and generating PDF health reports.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
